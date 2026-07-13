@@ -3,13 +3,21 @@
 A future project containing a hypervisor and virtualisation code.
 No promises.
 
+## Prebuild requirements
+
+base development things, including qemu and optionally gdb.
+Now do git submodule things if you want to make a bootable media later:
+
+```sh
+git submodule update --init --recursive
+```
+
 ## How to build
 
 Run:
 ```sh
-make debug-aetherium
+make
 ```
-press the unpause in qemu. 
 
 To get more debug information while running, build a full-debug version.
 might move this into a verbose mode or something:
@@ -17,9 +25,9 @@ might move this into a verbose mode or something:
 make debug-aetherium CFLAGS+=' -DTEST' 
 ```
 
-## How to run
+## License
 
-Read NABL readme, build, make run enjoy
+MIT License - See [LICENSE](LICENSE) file for details.
 
 ## Ideas
 

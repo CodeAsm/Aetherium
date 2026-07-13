@@ -1,0 +1,3 @@
+[submodule "external/NABL"]
+	path = external/NABL
+	url = git@gitlab.com:CodeAsm/NABL.git
